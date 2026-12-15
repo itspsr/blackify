@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Blackify</title>
+<link rel="stylesheet" href="popup.css">
+<header><img src="icon.png" width="36" alt="">Blackify <small>0.1</small></header>
+<p id="host">Connecting…</p>
+<fieldset disabled>
+<select id="scope" aria-label="Edit settings for"><option value="global">All websites</option><option value="site">This website</option><option value="tab">This tab · until reload</option></select>
+<label>Dark mode <input type="checkbox" id="enabled"></label>
+<div id="sample">The night sky <u>Explore →</u></div>
+<section id="grid"></section>
+<div class="colors">
+<label>Page<input type="color" id="bg"></label>
+<label>Text<input type="color" id="fg"></label>
+<label>Links<input type="color" id="link"></label>
+</div>
+<label for="dim">Image brightness <output></output></label>
+<input type="range" id="dim" min="20" max="100">
+<label>Only in system dark mode<input type="checkbox" id="system"></label>
+<button id="reset">Reset</button>
+</fieldset>
+<footer role="status"></footer>
+<script src="theme.js"></script><script src="popup.js"></script></html>
