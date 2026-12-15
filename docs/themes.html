@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theme gallery and image dimmer | Blackify</title>
+<meta name="description" content="Compare Blackify’s ten palettes, view exact color values and try image brightness from 20 to 100 percent.">
+<link rel="canonical" href="https://itspsr.github.io/blackify/themes.html">
+<meta property="og:title" content="Theme gallery and image dimmer | Blackify">
+<meta property="og:description" content="Compare Blackify’s ten palettes, view exact color values and try image brightness from 20 to 100 percent.">
+<meta property="og:image" content="https://itspsr.github.io/blackify/night.jpg">
+<meta property="og:url" content="https://itspsr.github.io/blackify/themes.html">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css">
+</head><body>
+<nav><a class="brand" href="./"><img width="38" src="icon.png" alt="">Blackify</a><a href="themes.html" aria-current="page">Themes</a><a href="install.html">Install</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a><a href="./#support">Donate</a><a href="https://github.com/itspsr/blackify">GitHub ↗</a></nav>
+<main><div class="intro"><small>THEME STUDIO</small><h1>Pick your night colors.</h1><p>Try different settings here. To use them on websites, select the same settings in the Blackify popup.</p></div><section class="grid"><figure><div class="bar"><b></b><b></b><b></b><span>Interactive preview</span></div>
+<article><span>FIELD NOTES &nbsp; / &nbsp; 04</span><strong>Finding the Milky Way</strong><div>Leave the city lights behind. Give your eyes a few minutes to adjust, then look for a pale ribbon of stars across the sky.</div><br><span>READING TIME · 3 MIN</span></article>
+<figcaption><output aria-live="polite">Choose a theme · AMOLED</output></figcaption></figure><div><h2>Start with a preset.</h2><p>Choose AMOLED for pure black, Sepia for warm text or Contrast for white text with yellow links. Use the Page, Text and Links pickers in the extension to fine-tune each color.</p><a href="install.html">Install the beta →</a></div></section><section id="brightness" class="grid"><img class="wide" id="photo" alt="Observatory beneath a starry sky" src="stars.jpg"><div><small>LIVE DEMO</small><h2>Adjust the image.</h2><label for="dim">Image brightness · <b id="value">100%</b></label><input id="dim" type="range" min="20" max="100" value="100"><p>The extension applies this to image elements. Videos and CSS background pictures keep their own brightness.</p></div></section><section><h2>Palette reference</h2><div class="gallery"><div style="background:#000000;color:#eeeeef"><strong>AMOLED</strong><span style="color:#bea6ff">Page #000000</span><br>Text #eeeeef<br><span style="color:#bea6ff">Links #bea6ff</span></div><div style="background:#0d1117;color:#e6edf3"><strong>Midnight</strong><span style="color:#79c0ff">Page #0d1117</span><br>Text #e6edf3<br><span style="color:#79c0ff">Links #79c0ff</span></div><div style="background:#061b2c;color:#d5f5ff"><strong>Ocean</strong><span style="color:#68e4ee">Page #061b2c</span><br>Text #d5f5ff<br><span style="color:#68e4ee">Links #68e4ee</span></div><div style="background:#202124;color:#f1f3f4"><strong>Graphite</strong><span style="color:#a8c7fa">Page #202124</span><br>Text #f1f3f4<br><span style="color:#a8c7fa">Links #a8c7fa</span></div><div style="background:#241c15;color:#ffeaca"><strong>Sepia</strong><span style="color:#ffc87c">Page #241c15</span><br>Text #ffeaca<br><span style="color:#ffc87c">Links #ffc87c</span></div><div style="background:#091c16;color:#dcf4df"><strong>Forest</strong><span style="color:#76edb7">Page #091c16</span><br>Text #dcf4df<br><span style="color:#76edb7">Links #76edb7</span></div><div style="background:#211022;color:#ffe3f6"><strong>Plum</strong><span style="color:#ff99d9">Page #211022</span><br>Text #ffe3f6<br><span style="color:#ff99d9">Links #ff99d9</span></div><div style="background:#000000;color:#83ff99"><strong>Terminal</strong><span style="color:#bbffdf">Page #000000</span><br>Text #83ff99<br><span style="color:#bbffdf">Links #bbffdf</span></div><div style="background:#000000;color:#ffffff"><strong>Contrast</strong><span style="color:#ffff00">Page #000000</span><br>Text #ffffff<br><span style="color:#ffff00">Links #ffff00</span></div><div style="background:#200f0c;color:#ffe3da"><strong>Ember</strong><span style="color:#ff9775">Page #200f0c</span><br>Text #ffe3da<br><span style="color:#ff9775">Links #ff9775</span></div></div></section></main>
+<footer><span>Blackify · Pratik Kumar · MIT</span><a href="https://github.com/itspsr/blackify/releases/tag/v0.2.0">Release notes</a><a href="https://github.com/itspsr/blackify/issues">Report a bug</a><a href="https://github.com/alrra/browser-logos">Browser logo credits</a></footer>
+<script>
+const themes={
+  AMOLED:['#000000','#eeeeef','#bea6ff'],
+  Midnight:['#0d1117','#e6edf3','#79c0ff'],
+  Ocean:['#061b2c','#d5f5ff','#68e4ee'],
+  Graphite:['#202124','#f1f3f4','#a8c7fa'],
+  Sepia:['#241c15','#ffeaca','#ffc87c'],
+  Forest:['#091c16','#dcf4df','#76edb7'],
+  Plum:['#211022','#ffe3f6','#ff99d9'],
+  Terminal:['#000000','#83ff99','#bbffdf'],
+  Contrast:['#000000','#ffffff','#ffff00'],
+  Ember:['#200f0c','#ffe3da','#ff9775']
+};
+const sample=document.querySelector('article');
+for(const [name,[bg,fg,link]] of Object.entries(themes)){
+ const button=document.createElement('button');
+ button.title=name;
+ button.setAttribute('aria-label',name);
+ button.setAttribute('aria-pressed',name==='AMOLED');
+ button.style.background='linear-gradient(135deg,'+bg+' 50%,'+link+' 50%)';
+ button.onclick=()=>{
+  document.querySelectorAll('figcaption button').forEach(b=>b.setAttribute('aria-pressed',b===button));
+  sample.style.background=bg;
+  sample.style.color=fg;
+  sample.style.setProperty('--link',link);
+  document.querySelector('output').textContent='Choose a theme · '+name;
+ };
+ document.querySelector('figcaption').append(button);
+}
+document.querySelector('#dim').oninput=e=>{
+ const level=e.target.value+'%';
+ document.querySelector('#value').textContent=level;
+ document.querySelector('#photo').style.filter='brightness('+level+')';
+};</script></body></html>
