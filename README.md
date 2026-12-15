@@ -4,6 +4,12 @@
 <p align="center"><strong>0.1.0 preview</strong> · Manifest V3 · MIT · No runtime dependencies</p>
 <p align="center"><a href="https://github.com/itspsr/blackify/archive/refs/heads/main.zip">Download ZIP</a> · <a href="#installation">Installation</a> · <a href="#privacy">Privacy</a> · <a href="https://github.com/itspsr/blackify/issues">Report a problem</a></p>
 
+[Website and interactive theme preview](https://itspsr.github.io/blackify/) · [Desktop release and checksums](https://github.com/itspsr/blackify/releases/tag/v0.1.0) · [GitHub Packages](https://github.com/users/itspsr/packages/npm/package/blackify)
+
+**Quick downloads** — [Chromium ZIP](https://github.com/itspsr/blackify/releases/download/v0.1.0/blackify-chromium-0.1.0.zip) · [Firefox ZIP](https://github.com/itspsr/blackify/releases/download/v0.1.0/blackify-firefox-0.1.0.zip)
+
+For these two release archives, extract the ZIP and use its root folder directly in the instructions below. The source ZIP has an extra extension folder.
+
 ## About
 
 Blackify is an open-source dark mode extension for people who want different colors on different websites. Use pure black on an OLED screen, save Sepia for a news site and try Ocean in a single tab. Changes apply to ordinary web pages. Your browser toolbar keeps its own theme.
@@ -11,6 +17,10 @@ Blackify is an open-source dark mode extension for people who want different col
 ![Ten theme samples showing actual background, text and link colors](themes.svg)
 
 ## Browser compatibility
+
+<table><tr><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_256x256.png" alt="Chrome"><br>Chrome</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/edge/edge_256x256.png" alt="Edge"><br>Edge</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/brave/brave_256x256.png" alt="Brave"><br>Brave</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/vivaldi/vivaldi_256x256.png" alt="Vivaldi"><br>Vivaldi</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/opera/opera_256x256.png" alt="Opera"><br>Opera</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/firefox/firefox_256x256.png" alt="Firefox"><br>Firefox</td></tr></table>
+
+[Browser logos](https://github.com/alrra/browser-logos) belong to their respective owners.
 
 These are development targets. Automated checks cover theme logic and resources. Browser installation and visual compatibility still need real-device testing.
 

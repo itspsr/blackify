@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blackify — AMOLED dark mode for Chrome, Firefox, Edge & Brave</title>
+<meta name="description" content="Try ten dark themes, customize website colors and dim images with Blackify, a free open-source desktop browser extension. Download Chromium and Firefox previews.">
+<link rel="canonical" href="https://itspsr.github.io/blackify/">
+<meta property="og:title" content="Blackify · Give the web a night mode">
+<meta property="og:image" content="https://itspsr.github.io/blackify/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:30px}
+body{margin:0;color:#f7f4ff;background:radial-gradient(ellipse 60% 480px at 77% 23%,#251647,transparent),#09090f;font:16px/1.6 system-ui}
+main,nav,footer{width:min(1120px,90%);margin:auto}
+nav,footer,.brand,.row,.bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav,footer{padding:24px 0;justify-content:space-between}
+nav{border-bottom:1px solid #ffffff19;font-size:14px}
+.brand{font-size:22px;font-weight:750;letter-spacing:-1px;gap:9px;margin-right:auto;color:white}
+img{vertical-align:middle}.brand img{border-radius:10px}
+a{color:#d6c7fa;text-decoration:none}a:hover{text-decoration:underline}
+header{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:95px 0}
+h1,h2,h3,p{margin:0 0 20px}h1{font-size:clamp(54px,6.3vw,88px);line-height:1;letter-spacing:-.065em}
+em{font-style:normal;color:#bf9bff}
+p,footer{color:#b6b3c6}header p{max-width:440px;font-size:18px}
+small{display:block;font:bold 12px monospace;letter-spacing:1.6px;color:#8cf0c1;margin-bottom:22px}
+.cta{background:#c5a4ff;color:#150d23;padding:13px 22px;border-radius:13px;font-weight:700;display:inline-block}
+figure{margin:0;background:#171620;border:1px solid #ffffff24;border-radius:23px;padding:10px;box-shadow:0 25px 60px #0006;min-width:0}
+.bar{padding:6px 10px 14px;font:12px monospace;color:#c3bfcf;gap:7px}
+.bar b{width:9px;height:9px;background:#736a89;border-radius:50%}
+.bar span{margin-left:auto}
+article{border-radius:15px;background:black;color:#eeeeef;padding:32px}
+article strong{display:block;font:normal 37px/1.1 Georgia;letter-spacing:-1px;margin:15px 0}
+article div{font:17px/1.6 Georgia}
+article span{font:12px monospace;letter-spacing:1px;color:var(--link,#bea6ff)}
+figcaption{padding:15px 8px 5px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+button{width:30px;height:30px;border:1px solid #ffffff44;border-radius:50%;cursor:pointer}
+button[aria-pressed=true]{outline:2px solid #eee;outline-offset:2px}
+output{width:100%;font-size:13px;margin-bottom:6px}
+section{padding:50px 0;border-top:1px solid #ffffff20}
+h2{font-size:clamp(32px,4vw,49px);letter-spacing:-.045em;line-height:1.1}
+#logos{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:30px 0}
+#logos a,.card{border-radius:17px;border:1px solid #ffffff18;background:#13131d;padding:24px}
+#logos a{text-align:center;color:white;padding:18px 4px}
+#logos img{display:block;margin:0 auto 10px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+ol{padding-left:22px;color:#cac7d6}li{margin:10px 0}code{overflow-wrap:anywhere;color:#a1e9ce}
+footer{font-size:13px;border-top:1px solid #ffffff20}
+@media(max-width:800px){header,.cards{grid-template-columns:1fr;gap:32px}header{padding:55px 0}#logos{grid-template-columns:repeat(3,1fr)}nav{gap:12px}nav .extra{display:none}article{padding:22px}button{width:24px;height:24px}figcaption{justify-content:flex-start;gap:12px}}
+</style></head>
+<body><nav><a class="brand" href="./"><img width="38" src="icon.png" alt="">Blackify</a><a class="extra" href="#browsers">Browsers</a><a href="#install">Install</a><a href="https://github.com/itspsr/blackify">GitHub ↗</a></nav>
+<main><header><div><small>● &nbsp; DESKTOP PREVIEW &nbsp; / &nbsp; 0.1.0</small>
+<h1>The web,<br><em>after dark.</em></h1>
+<p>Switch to pure AMOLED black or pick a softer shade. Set a theme for every website, one domain or just the tab you’re reading.</p>
+<div class="row"><a class="cta" href="#install">Get Blackify ↓</a><a href="https://github.com/itspsr/blackify/releases/tag/v0.1.0">Release notes ↗</a></div></div>
+<figure><div class="bar"><b></b><b></b><b></b><span>Interactive preview</span></div>
+<article><span>FIELD NOTES &nbsp; / &nbsp; 04</span><strong>Finding the Milky Way</strong><div>Leave the city lights behind. Give your eyes a few minutes to adjust, then look for a pale ribbon of stars across the sky.</div><br><span>READING TIME · 3 MIN</span></article>
+<figcaption><output aria-live="polite">Choose a theme · AMOLED</output></figcaption></figure></header>
+<section id="browsers"><small>01 &nbsp; / &nbsp; BROWSERS</small><h2>Choose your desktop browser.</h2>
+<div id="logos"><a href="#chromium"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_256x256.png" alt="Chrome">Chrome</a><a href="#chromium"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/edge/edge_256x256.png" alt="Edge">Edge</a><a href="#chromium"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/brave/brave_256x256.png" alt="Brave">Brave</a><a href="#chromium"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/vivaldi/vivaldi_256x256.png" alt="Vivaldi">Vivaldi</a><a href="#chromium"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/opera/opera_256x256.png" alt="Opera">Opera</a><a href="#firefox"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/firefox/firefox_256x256.png" alt="Firefox">Firefox</a></div>
+<p>Chrome and Edge are the primary Chromium targets. Brave, Vivaldi and Opera share the same build where unpacked extensions are supported. Firefox uses a temporary add-on. Real-browser testing is pending. Safari and mobile builds are unavailable.</p></section>
+<section id="install"><small>02 &nbsp; / &nbsp; INSTALLATION</small><h2>Start with a desktop preview.</h2>
+<p>These unsigned builds run in developer mode. Extract your ZIP before loading it.</p>
+<div class="cards"><div class="card" id="chromium"><h3>Chromium browsers</h3><a class="cta" href="https://github.com/itspsr/blackify/releases/download/v0.1.0/blackify-chromium-0.1.0.zip">Chromium ZIP ↓</a>
+<ol><li>Open Extensions from your browser menu. Chrome users can enter <code>chrome://extensions</code>.</li><li>Enable Developer mode and click Load unpacked.</li><li>Select the extracted folder containing manifest.json. Keep the folder in place.</li></ol></div>
+<div class="card" id="firefox"><h3>Firefox desktop</h3><a class="cta" href="https://github.com/itspsr/blackify/releases/download/v0.1.0/blackify-firefox-0.1.0.zip">Firefox ZIP ↓</a>
+<ol><li>Open <code>about:debugging#/runtime/this-firefox</code>.</li><li>Click Load Temporary Add-on and choose manifest.json from the extracted folder.</li><li>Repeat after restarting Firefox.</li></ol></div></div>
+<br><p>Refresh a regular website, open Blackify and choose a preset. Browser settings and protected pages cannot be themed. <a href="https://github.com/itspsr/blackify/releases/download/v0.1.0/SHA256SUMS.txt">Check download hashes ↗</a></p></section>
+<section><small>03 &nbsp; / &nbsp; PRIVACY</small><h2>Your settings stay in your browser.</h2><p>Blackify uses page access to apply colors and stores site preferences locally. No account, analytics or remote theme service. Inspect the code or suggest a fix on GitHub.</p><div class="row"><a href="https://github.com/itspsr/blackify/tree/main/extension">Source code ↗</a><a href="https://github.com/itspsr/blackify/issues">Report a problem ↗</a></div></section></main>
+<footer>Blackify · Pratik Kumar · MIT <a href="https://github.com/alrra/browser-logos">Browser logos belong to their respective owners ↗</a></footer>
+<script>
+const themes={
+  AMOLED:['#000000','#eeeeef','#bea6ff'],
+  Midnight:['#0d1117','#e6edf3','#79c0ff'],
+  Ocean:['#061b2c','#d5f5ff','#68e4ee'],
+  Graphite:['#202124','#f1f3f4','#a8c7fa'],
+  Sepia:['#241c15','#ffeaca','#ffc87c'],
+  Forest:['#091c16','#dcf4df','#76edb7'],
+  Plum:['#211022','#ffe3f6','#ff99d9'],
+  Terminal:['#000000','#83ff99','#bbffdf'],
+  Contrast:['#000000','#ffffff','#ffff00'],
+  Ember:['#200f0c','#ffe3da','#ff9775']
+};
+const sample=document.querySelector('article');
+for(const [name,[bg,fg,link]] of Object.entries(themes)){
+ const button=document.createElement('button');
+ button.title=name;
+ button.setAttribute('aria-label',name);
+ button.setAttribute('aria-pressed',name==='AMOLED');
+ button.style.background='linear-gradient(135deg,'+bg+' 50%,'+link+' 50%)';
+ button.onclick=()=>{
+  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===button));
+  sample.style.background=bg;
+  sample.style.color=fg;
+  sample.style.setProperty('--link',link);
+  document.querySelector('output').textContent='Choose a theme · '+name;
+ };
+ document.querySelector('figcaption').append(button);
+}
+</script></body></html>
