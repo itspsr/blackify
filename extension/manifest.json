@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Blackify – Dark Mode & AMOLED Black",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Customize website colors, dim images and switch between AMOLED black and night themes per site or current tab.",
   "permissions": ["storage","activeTab"],
   "icons": {"128":"icon.png"},

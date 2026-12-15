@@ -1,14 +1,16 @@
 <p align="center"><img src="extension/icon.png" width="96" alt="Blackify crescent and star"></p>
 <h1 align="center">Blackify · Dark mode for websites</h1>
 <p align="center">AMOLED black, warmer reading colors and custom night themes for your browser.</p>
-<p align="center"><strong>0.1.0 preview</strong> · Manifest V3 · MIT · No runtime dependencies</p>
+<p align="center"><strong>0.2.0 public beta</strong> · Manifest V3 · MIT · No runtime dependencies</p>
 <p align="center"><a href="https://github.com/itspsr/blackify/archive/refs/heads/main.zip">Download ZIP</a> · <a href="#installation">Installation</a> · <a href="#privacy">Privacy</a> · <a href="https://github.com/itspsr/blackify/issues">Report a problem</a></p>
 
-[Website and interactive theme preview](https://itspsr.github.io/blackify/) · [Desktop release and checksums](https://github.com/itspsr/blackify/releases/tag/v0.1.0) · [GitHub Packages](https://github.com/users/itspsr/packages/npm/package/blackify)
+[Website and interactive theme preview](https://itspsr.github.io/blackify/) · [Desktop release and checksums](https://github.com/itspsr/blackify/releases/tag/v0.2.0) · [GitHub Packages](https://github.com/users/itspsr/packages/npm/package/blackify)
 
-**Quick downloads** — [Chromium ZIP](https://github.com/itspsr/blackify/releases/download/v0.1.0/blackify-chromium-0.1.0.zip) · [Firefox ZIP](https://github.com/itspsr/blackify/releases/download/v0.1.0/blackify-firefox-0.1.0.zip)
+**Quick downloads** — [Chromium ZIP](https://github.com/itspsr/blackify/releases/download/v0.2.0/blackify-chromium-0.2.0.zip) · [Firefox ZIP](https://github.com/itspsr/blackify/releases/download/v0.2.0/blackify-firefox-0.2.0.zip)
 
-For these two release archives, extract the ZIP and use its root folder directly in the instructions below. The source ZIP has an extra extension folder.
+[Safari macOS source](https://github.com/itspsr/blackify/releases/download/v0.2.0/blackify-safari-source-0.2.0.zip) · [Support development](#donations)
+
+For the Chromium and Firefox archives, extract the ZIP and use its root folder directly in the instructions below. The source ZIP has an extra extension folder.
 
 ## About
 
@@ -18,18 +20,18 @@ Blackify is an open-source dark mode extension for people who want different col
 
 ## Browser compatibility
 
-<table><tr><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_256x256.png" alt="Chrome"><br>Chrome</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/edge/edge_256x256.png" alt="Edge"><br>Edge</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/brave/brave_256x256.png" alt="Brave"><br>Brave</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/vivaldi/vivaldi_256x256.png" alt="Vivaldi"><br>Vivaldi</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/opera/opera_256x256.png" alt="Opera"><br>Opera</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/firefox/firefox_256x256.png" alt="Firefox"><br>Firefox</td></tr></table>
+<table><tr><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_256x256.png" alt="Chrome"><br>Chrome</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/edge/edge_256x256.png" alt="Edge"><br>Edge</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/brave/brave_256x256.png" alt="Brave"><br>Brave</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/vivaldi/vivaldi_256x256.png" alt="Vivaldi"><br>Vivaldi</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/opera/opera_256x256.png" alt="Opera"><br>Opera</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/firefox/firefox_256x256.png" alt="Firefox"><br>Firefox</td><td align="center"><img width="44" height="44" src="https://raw.githubusercontent.com/alrra/browser-logos/main/src/safari/safari_256x256.png" alt="Safari"><br>Safari</td></tr></table>
 
 [Browser logos](https://github.com/alrra/browser-logos) belong to their respective owners.
 
-These are development targets. Automated checks cover theme logic and resources. Browser installation and visual compatibility still need real-device testing.
+The [Chromium 141 integration test](https://github.com/itspsr/blackify/actions/runs/49621390480/job/152817362639) loaded the unpacked extension and verified the default page, AMOLED, an Ocean site override and restoration. Other browsers and manual popup interaction still need testing.
 
 | Browser | How to try it | Status |
 | --- | --- | --- |
-| Chrome, Chromium, Microsoft Edge | Load unpacked | Desktop preview |
+| Chrome, Chromium, Microsoft Edge | Load unpacked | Public beta |
 | Brave, Vivaldi, Opera | Load unpacked where available | Expected Chromium compatibility |
-| Firefox desktop | Temporary add-on | Unsigned preview |
-| Safari on Mac, iPhone or iPad | Requires Apple app packaging and signing | No ready-to-install app |
+| Firefox desktop | Temporary add-on | Unsigned beta |
+| Safari on macOS | Build and sign with Xcode | Experimental source build |
 | Android browsers, including Firefox | Distribution and API support vary | No tested mobile package |
 | Other iOS browsers or browsers without WebExtensions | No install path provided | Unsupported |
 
@@ -56,7 +58,11 @@ These are development targets. Automated checks cover theme logic and resources.
 
 [Mozilla temporary installation guide](https://extensionworkshop.com/documentation/develop/temporary-installation-in-firefox/)
 
-### Safari development
+### Safari for macOS
+
+Download the [Safari source](https://github.com/itspsr/blackify/releases/download/v0.2.0/blackify-safari-source-0.2.0.zip). On a Mac with Xcode installed, extract it, open Terminal in that folder and run `bash Build-Safari.command` to generate and open the project. Assign your signing team to both targets. Select the Blackify scheme, choose My Mac, then build and run. In Safari Settings → Extensions, enable Blackify and grant access. No signed installer, iPhone or iPad build is included.
+
+#### Rebuild from source
 
 On a Mac with Xcode installed, follow [Apple’s conversion guide](https://developer.apple.com/documentation/safariservices/converting-a-web-extension-for-safari) using the extension folder. Review API warnings, configure signing and run the containing app before enabling the extension in Safari settings. This route is experimental.
 
@@ -83,6 +89,18 @@ Blackify makes no network requests and includes no analytics. The content script
 - **Unreadable page?** Turn off This website. Background images, charts, translucent overlays, embedded frames and shadow DOM may retain original colors or lose contrast. Protected browser pages, extension stores and built-in viewers may block extensions.
 - **Updating?** Replace the extracted files, reload the extension from the manager and refresh open pages.
 - **Removing?** Choose Remove in the extensions manager and refresh open pages.
+
+## Donations
+
+Blackify is free and open source. Optional Bitcoin donations support development.
+
+<img src="docs/bitcoin.svg" width="184" alt="Bitcoin donation QR code">
+
+Bitcoin mainnet address
+
+`bc1qgragphxhay3882rktetftvtkwejewskmaxtj64`
+
+[Copy the address on the website](https://itspsr.github.io/blackify/#support)
 
 ## Contribute
 

@@ -5,6 +5,10 @@ on:
     paths: ['.github/workflows/beta.yml','browser-test.cjs','extension/**']
   workflow_dispatch:
   workflow_call:
+    inputs:
+      desktop_only:
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -22,16 +26,21 @@ jobs:
           npm install --no-save playwright@1.56.1
           npx playwright install chromium
           node browser-test.cjs
+          version=$(node -p 'require("./extension/manifest.json").version')
+          cp -r chromium safari
+          chmod +x Build-Safari.command
           cp -r extension firefox
           for target in chromium firefox; do
             cp LICENSE "$target/"
-            (cd "$target" && zip -X "../blackify-$target-0.2.0.zip" *)
+            (cd "$target" && zip -X "../blackify-$target-$version.zip" *)
           done
+          zip -Xr "blackify-safari-source-$version.zip" safari Build-Safari.command LICENSE RELEASE.md
       - uses: actions/upload-artifact@v4
         with:
           name: desktop
           path: '*.zip'
   safari:
+    if: ${{ !inputs.desktop_only }}
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
@@ -39,12 +48,13 @@ jobs:
         run: |
           cp -r extension safari
           node -e 'const m=require("./safari/manifest.json");delete m.browser_specific_settings;require("fs").writeFileSync("safari/manifest.json",JSON.stringify(m,null,2))'
-          xcrun safari-web-extension-packager "$PWD/safari" --project-location "$PWD/build" --app-name Blackify --bundle-identifier io.github.itspsr.Blackify --macos-only --copy-resources --no-open --no-prompt
+          bash Build-Safari.command
           project=$(find build -name '*.xcodeproj' -print -quit)
           test -n "$project"
           xcodebuild -project "$project" -scheme Blackify -configuration Release -derivedDataPath "$PWD/out" CODE_SIGNING_ALLOWED=NO build > build.log || { tail -80 build.log; exit 1; }
+          version=$(node -p 'require("./extension/manifest.json").version')
           cp LICENSE build/
-          ditto -c -k build blackify-safari-xcode-0.2.0.zip
+          ditto -c -k build blackify-safari-xcode-$version.zip
       - uses: actions/upload-artifact@v4
         with:
           name: safari

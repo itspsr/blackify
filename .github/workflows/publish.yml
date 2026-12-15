@@ -1,4 +1,4 @@
-name: Publish Blackify preview
+name: Publish Blackify public beta
 on:
   push:
     branches: [main]
@@ -8,7 +8,14 @@ permissions:
   contents: write
   packages: write
 jobs:
+  validate:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/beta.yml
+    with:
+      desktop_only: true
   release:
+    needs: validate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,22 +25,21 @@ jobs:
           registry-url: https://npm.pkg.github.com
           scope: '@itspsr'
       - run: npm test
-      - name: Build archives and publish preview
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+      - name: Publish validated public beta
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           version=$(node -p 'require("./package.json").version')
           test "$version" = "$(node -p 'require("./extension/manifest.json").version')"
-          cp -r extension firefox
-          cp -r extension chromium
-          node -e 'const m=require("./chromium/manifest.json");delete m.browser_specific_settings;require("fs").writeFileSync("chromium/manifest.json",JSON.stringify(m,null,2))'
-          for target in chromium firefox; do
-            cp LICENSE "$target/"
-            (cd "$target" && zip -X "../blackify-$target-$version.zip" *)
+          for target in chromium firefox safari-source; do
+            unzip -t "blackify-$target-$version.zip"
           done
           sha256sum *.zip > SHA256SUMS.txt
           if ! gh release view "v$version"; then
-            gh release create "v$version" *.zip SHA256SUMS.txt --target "$GITHUB_SHA" --prerelease --title "Blackify $version · Desktop preview" --notes-file RELEASE.md
+            gh release create "v$version" *.zip SHA256SUMS.txt --target "$GITHUB_SHA" --prerelease --title "Blackify $version · Public beta" --notes-file RELEASE.md
           fi
       - run: npm publish
         env:
