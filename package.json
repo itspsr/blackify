@@ -1,0 +1,12 @@
+{
+  "name":"@itspsr/blackify",
+  "version":"0.1.0",
+  "description":"Blackify dark mode WebExtension source with AMOLED and per-site themes",
+  "license":"MIT",
+  "repository":"https://github.com/itspsr/blackify.git",
+  "homepage":"https://itspsr.github.io/blackify/",
+  "files":["extension/"],
+  "keywords":["dark-mode","webextension","amoled","firefox","chrome-extension"],
+  "scripts":{"test":"node test.cjs"},
+  "publishConfig":{"registry":"https://npm.pkg.github.com"}
+}
