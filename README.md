@@ -3,7 +3,7 @@
 <h1 align="center"><img src="extension/icon.png" width="36" alt=""> Blackify</h1>
 <p align="center">Dark mode for websites, down to a single tab.</p>
 <p align="center"><strong>Public beta 0.2.0</strong> &nbsp; · &nbsp; Manifest V3 &nbsp; · &nbsp; MIT &nbsp; · &nbsp; No runtime dependencies</p>
-<p align="center"><a href="https://itspsr.github.io/blackify/themes.html">Try the themes</a> &nbsp; · &nbsp; <a href="#installation">Install</a> &nbsp; · &nbsp; <a href="https://itspsr.github.io/blackify/help.html">Help</a> &nbsp; · &nbsp; <a href="#contribute">Contribute</a> &nbsp; · &nbsp; <a href="#donations">Donate</a></p>
+<p align="center"><a href="https://itspsr.github.io/blackify/themes.html">Try the themes</a> &nbsp; · &nbsp; <a href="#installation">Install</a> &nbsp; · &nbsp; <a href="https://itspsr.github.io/blackify/help.html">Help</a> &nbsp; · &nbsp; <a href="#contribute">Contribute</a> &nbsp; · &nbsp; <a href="#support-blackify">Sponsor</a></p>
 
 Blackify lets you use **pure AMOLED black** across the web, save a warmer palette for a favorite news site and try a different theme in one tab. Your preferences stay in your browser.
 
@@ -83,18 +83,6 @@ Blackify makes no network requests and includes no analytics. The content script
 
 [More troubleshooting tips](https://itspsr.github.io/blackify/help.html)
 
-## Donations
-
-Blackify is free and open source. Optional Bitcoin donations support development.
-
-<img src="docs/bitcoin.svg" width="184" alt="Bitcoin donation QR code">
-
-Bitcoin mainnet address
-
-`bc1qgragphxhay3882rktetftvtkwejewskmaxtj64`
-
-[Copy the address on the website](https://itspsr.github.io/blackify/#support)
-
 ## Contribute
 
 [Report a bug](https://github.com/itspsr/blackify/issues/new) · [View the website source](docs) · [Explore the extension](extension)
@@ -104,3 +92,32 @@ Run `node test.cjs` from the repository root using Node.js 18 or newer. Edit the
 Before submitting a pull request, test two tabs on the same domain, a second domain, system switching, form focus, image brightness and restoration after disabling. Include browser version, OS and reproduction steps. Redact private information from screenshots.
 
 Created by [Pratik Kumar](https://github.com/itspsr). Released under the [MIT License](LICENSE).
+
+## Support Blackify
+
+Blackify is free, open source, and built for everyone. If you enjoy using it, consider supporting its independent development. Every contribution helps keep Blackify free, private, and continuously improving.
+
+Donations are completely voluntary. Every Blackify feature stays free for everyone — there are no premium locks or paid subscriptions.
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/itspsr) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/Bharatboxcloud) [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/bharatboxcloud)
+
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60">](https://www.buymeacoffee.com/Bharatboxcloud)
+
+[<img src="https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/ko-fi-button.svg" alt="Support on Ko-fi" width="217" height="60">](https://ko-fi.com/bharatboxcloud)
+
+<details>
+<summary>Show donation QR codes</summary>
+
+[<img src="https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee donation QR code" width="210" height="210">](https://www.buymeacoffee.com/Bharatboxcloud)
+
+[<img src="https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/ko-fi-qr.png" alt="Ko-fi donation QR code" width="205" height="205">](https://ko-fi.com/bharatboxcloud)
+
+<img src="docs/bitcoin.svg" width="184" alt="Bitcoin donation QR code">
+
+Bitcoin mainnet address: `bc1qgragphxhay3882rktetftvtkwejewskmaxtj64`
+
+</details>
+
+Prefer a web page? Visit the [Blackify support page](https://itspsr.github.io/blackify/support.html).
+
+Thank you to every sponsor and contributor who helps keep Blackify free, private, and continuously improving.

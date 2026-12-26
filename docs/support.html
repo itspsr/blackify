@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support Blackify — voluntary donations</title>
+<meta name="description" content="Support Blackify's independent development through GitHub Sponsors, Ko-fi, Buy Me a Coffee or Bitcoin. Blackify is free and open source; donations are voluntary.">
+<link rel="canonical" href="https://itspsr.github.io/blackify/support.html">
+<meta property="og:title" content="Support Blackify">
+<meta property="og:description" content="Blackify is free, open source, and built for everyone. If you enjoy using it, consider supporting its independent development. Every contribution helps keep Blackify free, private, and continuously improving.">
+<meta property="og:image" content="https://itspsr.github.io/blackify/night.jpg">
+<meta property="og:url" content="https://itspsr.github.io/blackify/support.html">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css">
+</head><body>
+<nav><a class="brand" href="./"><img width="38" src="icon.png" alt="">Blackify</a><a href="themes.html">Themes</a><a href="install.html">Install</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a><a class="sponsor-btn" href="support.html" aria-current="page" aria-label="Sponsor Blackify"><span aria-hidden="true">♥</span> Sponsor</a><a href="https://github.com/itspsr/blackify">GitHub ↗</a></nav>
+<main><div class="intro"><small>SUPPORT / VOLUNTARY DONATIONS</small><h1>Support Blackify.</h1><p>Blackify is free, open source, and built for everyone. If you enjoy using it, consider supporting its independent development. Every contribution helps keep Blackify free, private, and continuously improving.</p><p>Donations are completely voluntary. Every Blackify feature stays free for everyone — there are no premium feature locks or paid subscriptions, and the extension never shows donation popups or advertisements.</p></div>
+<section><h2>Choose a platform.</h2><div class="donate-buttons"><a href="https://github.com/sponsors/itspsr" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor Blackify on GitHub Sponsors" height="60"></a><a href="https://ko-fi.com/bharatboxcloud" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/ko-fi-button.svg" alt="Support on Ko-fi" width="217" height="60"></a><a href="https://www.buymeacoffee.com/Bharatboxcloud" target="_blank" rel="noopener"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a></div></section>
+<section><h2>Scan a QR code.</h2><div class="qr-grid"><figure class="qr-card"><a href="https://ko-fi.com/bharatboxcloud" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/ko-fi-qr.png" alt="Ko-fi donation QR code" width="205" height="205" loading="lazy"></a><figcaption>Ko-fi</figcaption></figure><figure class="qr-card"><a href="https://www.buymeacoffee.com/Bharatboxcloud" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee donation QR code" width="210" height="210" loading="lazy"></a><figcaption>Buy Me a Coffee</figcaption></figure><figure class="qr-card"><img width="205" height="205" src="bitcoin.svg" alt="Bitcoin donation QR code" loading="lazy"><figcaption>Bitcoin mainnet<br><code id="btc">bc1qgragphxhay3882rktetftvtkwejewskmaxtj64</code><br><button type="button" id="copy" class="cta copy-btn">Copy Bitcoin address</button><span id="status" role="status"></span></figcaption></figure></div>
+<!-- UPI donation QR: add docs/upi-qr.png here once the maintainer provides the separate donation QR. -->
+</section>
+<section><h2>Thank you.</h2><p>Thank you to every sponsor and contributor who helps keep Blackify free, private, and continuously improving. Donor information is never published without permission. Starring the <a href="https://github.com/itspsr/blackify">GitHub repository</a> or reporting a bug helps too.</p></section></main>
+<footer><span>Blackify · Pratik Kumar · MIT</span><a href="https://github.com/itspsr/blackify/releases/tag/v0.2.0">Release notes</a><a href="https://github.com/itspsr/blackify/issues">Report a bug</a><a href="https://github.com/alrra/browser-logos">Browser logo credits</a><span class="footer-support">Support: <a href="https://github.com/sponsors/itspsr" target="_blank" rel="noopener">GitHub Sponsors</a> · <a href="https://ko-fi.com/bharatboxcloud" target="_blank" rel="noopener">Ko-fi</a> · <a href="https://www.buymeacoffee.com/Bharatboxcloud" target="_blank" rel="noopener">Buy Me a Coffee</a></span></footer>
+<script>
+document.querySelector('#copy').onclick=async()=>{
+ const label=document.querySelector('#status');
+ try{await navigator.clipboard.writeText(document.querySelector('#btc').textContent);label.textContent=' Address copied.'}
+ catch{label.textContent=' Select the address above and copy it manually.'}
+};
+</script></body></html>
